@@ -1,0 +1,22 @@
+{
+  "images" : [
+    {
+      "filename" : "Mode=Light, Category=Action, Type=Edit.pdf",
+      "idiom" : "universal"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "dark"
+        }
+      ],
+      "filename" : "Mode=Dark, Category=Action, Type=Edit.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
